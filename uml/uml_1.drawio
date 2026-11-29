@@ -1,0 +1,257 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT" pages="4">
+  <diagram id="class-er" name="Class ER">
+    <mxGraphModel dx="819" dy="998" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="di4VGGyoYF98DbFI17De-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Десктопное приложение&lt;br&gt;&lt;br&gt;C# / WPF" vertex="1">
+          <mxGeometry height="160" width="290" x="70" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="di4VGGyoYF98DbFI17De-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Telegram-бот&lt;br&gt;&lt;br&gt;Python / Aiogram" vertex="1">
+          <mxGeometry height="160" width="290" x="620" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="di4VGGyoYF98DbFI17De-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Единый сервер&lt;br&gt;&lt;br&gt;C# / ASP.NET Core Web API" vertex="1">
+          <mxGeometry height="160" width="290" x="350" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="di4VGGyoYF98DbFI17De-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Единая база данных&lt;br&gt;&lt;br&gt;PostgreSQL" vertex="1">
+          <mxGeometry height="120" width="225" x="385" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="di4VGGyoYF98DbFI17De-7" edge="1" parent="1" source="di4VGGyoYF98DbFI17De-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontColor=default;fontSize=14;labelBackgroundColor=none;endArrow=block;endFill=1;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="di4VGGyoYF98DbFI17De-3" value="">
+          <mxGeometry relative="1" x="-1" y="248" as="geometry">
+            <mxPoint x="-133" y="-220" as="offset" />
+            <mxPoint x="230" y="300.00000000000006" as="sourcePoint" />
+            <mxPoint x="510" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="di4VGGyoYF98DbFI17De-8" edge="1" parent="1" source="di4VGGyoYF98DbFI17De-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontColor=light-dark(#000000,#EDEDED);fontSize=14;labelBackgroundColor=none;endArrow=block;endFill=1;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontStyle=0;startArrow=none;startFill=0;" target="di4VGGyoYF98DbFI17De-3" value="&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212));&quot;&gt;REST API / HTTPS / JSON&lt;/span&gt;">
+          <mxGeometry relative="1" x="0.6923" y="-155" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="420" y="365" as="sourcePoint" />
+            <mxPoint x="700" y="485" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="di4VGGyoYF98DbFI17De-12" connectable="0" parent="di4VGGyoYF98DbFI17De-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=14;fontColor=light-dark(#000000,#EDEDED);fontStyle=0;labelBackgroundColor=none;" value="&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212));&quot;&gt;REST API / HTTPS / JSON&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0974" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="di4VGGyoYF98DbFI17De-9" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontColor=default;fontSize=14;labelBackgroundColor=none;endArrow=block;endFill=1;strokeWidth=2;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="di4VGGyoYF98DbFI17De-4" value="&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212));&quot;&gt;Entity Framework Core&lt;/span&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="497.5" y="600" as="sourcePoint" />
+            <mxPoint x="497.5" y="755" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="di4VGGyoYF98DbFI17De-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="UML Component Diagram" vertex="1">
+          <mxGeometry height="30" width="190" x="390" y="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="component" name="Component">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1350" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="desktop" value="Десктопное приложение&lt;br&gt;&lt;b&gt;C# / WPF&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="50" width="260" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="bot" value="Telegram-бот&lt;br&gt;&lt;b&gt;Python / aiogram&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="970" y="50" width="260" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="api" value="&lt;b&gt;REST API&lt;/b&gt;&lt;br&gt;C# / ASP.NET Core Web API" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="210" width="300" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="auth" value="Авторизация и роли" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="420" width="190" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="queue" value="Сервис очереди&lt;br&gt;и талонов" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="270" y="420" width="190" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="schedule" value="Сервис расписания" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="500" y="420" width="190" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="rep" value="Сервис репутации" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="730" y="420" width="190" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="notify" value="Сервис уведомлений" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="960" y="420" width="190" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="support" value="Сервис техподдержки" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="500" y="570" width="220" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="db" value="PostgreSQL&lt;br&gt;Единая база данных" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="740" width="220" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="tgapi" value="Telegram Bot API" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="990" y="210" width="210" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" value="HTTPS / JSON" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;" edge="1" parent="1" source="desktop" target="api">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="HTTPS / JSON" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;" edge="1" parent="1" source="bot" target="api">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="Telegram API" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;" edge="1" parent="1" source="bot" target="tgapi">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;" edge="1" parent="1" source="api" target="auth">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;" edge="1" parent="1" source="api" target="queue">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;" edge="1" parent="1" source="api" target="schedule">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;" edge="1" parent="1" source="api" target="rep">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;" edge="1" parent="1" source="api" target="notify">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;" edge="1" parent="1" source="api" target="support">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" value="EF Core" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;" edge="1" parent="1" source="auth" target="db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="EF Core" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;" edge="1" parent="1" source="queue" target="db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" value="EF Core" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;" edge="1" parent="1" source="schedule" target="db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" value="EF Core" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;" edge="1" parent="1" source="rep" target="db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" value="EF Core" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;" edge="1" parent="1" source="notify" target="db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" value="EF Core" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;" edge="1" parent="1" source="support" target="db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" value="Отправка сообщений" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;" edge="1" parent="1" source="notify" target="tgapi">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="ER - 5 сущностей" id="HAsblLvh3eO2EL4I5ytA">
+    <mxGraphModel dx="687" dy="828" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1050" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="User" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;align=left;spacingLeft=10;spacingTop=6;" value="&lt;b&gt;User&lt;/b&gt;&lt;hr&gt;Id: int (PK)&lt;br&gt;FullName: string&lt;br&gt;Login: string&lt;br&gt;PasswordHash: string&lt;br&gt;Role: string&lt;br&gt;Reputation: int" vertex="1">
+          <mxGeometry height="190" width="230" x="40" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="Department" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;align=left;spacingLeft=10;spacingTop=6;" value="&lt;b&gt;Department&lt;/b&gt;&lt;hr&gt;Id: int (PK)&lt;br&gt;Name: string&lt;br&gt;Description: string" vertex="1">
+          <mxGeometry height="120" width="230" x="360" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Service" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;align=left;spacingLeft=10;spacingTop=6;" value="&lt;b&gt;Service&lt;/b&gt;&lt;hr&gt;Id: int (PK)&lt;br&gt;DepartmentId: int (FK)&lt;br&gt;Name: string&lt;br&gt;QueueMode: string" vertex="1">
+          <mxGeometry height="145" width="240" x="690" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="TimeSlot" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;align=left;spacingLeft=10;spacingTop=6;" value="&lt;b&gt;TimeSlot&lt;/b&gt;&lt;hr&gt;Id: int (PK)&lt;br&gt;ServiceId: int (FK)&lt;br&gt;StartAt: datetime&lt;br&gt;EndAt: datetime&lt;br&gt;Capacity: int" vertex="1">
+          <mxGeometry height="160" width="240" x="690" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="Ticket" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;align=left;spacingLeft=10;spacingTop=6;" value="&lt;b&gt;Ticket&lt;/b&gt;&lt;hr&gt;Id: int (PK)&lt;br&gt;UserId: int (FK)&lt;br&gt;ServiceId: int (FK)&lt;br&gt;TimeSlotId: int (FK, nullable)&lt;br&gt;Number: string&lt;br&gt;Status: string&lt;br&gt;CreatedAt: datetime" vertex="1">
+          <mxGeometry height="190" width="250" x="360" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" edge="1" parent="1" source="Department" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=ERone;startArrow=ERmany;endFill=0;startFill=0;fontSize=12;" target="Service" value="1 : N">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="Service" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=ERone;startArrow=ERmany;endFill=0;startFill=0;fontSize=12;" target="TimeSlot" value="1 : N">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="Service" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=ERone;startArrow=ERmany;endFill=0;startFill=0;fontSize=12;" target="Ticket" value="1 : N">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="TimeSlot" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=ERone;startArrow=ERmany;endFill=0;startFill=0;fontSize=12;" target="Ticket" value="1 : N">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="User" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=ERone;startArrow=ERmany;endFill=0;startFill=0;fontSize=12;" target="Ticket" value="1 : N">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Component Diagram" id="AFopOh9IcQGkjq08CKeO">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1200" pageHeight="820" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Desktop" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;" value="Десктопное приложение&lt;br&gt;&lt;b&gt;C# / WPF&lt;/b&gt;" vertex="1">
+          <mxGeometry height="90" width="250" x="50" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Bot" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;" value="Telegram-бот&lt;br&gt;&lt;b&gt;Python / aiogram&lt;/b&gt;" vertex="1">
+          <mxGeometry height="90" width="250" x="850" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="API" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;" value="&lt;b&gt;Единый REST API&lt;/b&gt;&lt;br&gt;C# / ASP.NET Core Web API" vertex="1">
+          <mxGeometry height="100" width="300" x="420" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="Auth" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" value="Авторизация и роли" vertex="1">
+          <mxGeometry height="70" width="180" x="30" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="Queue" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" value="Сервис очереди&lt;br&gt;и талонов" vertex="1">
+          <mxGeometry height="70" width="180" x="240" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="Schedule" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" value="Сервис расписания" vertex="1">
+          <mxGeometry height="70" width="180" x="450" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="Reputation" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" value="Сервис репутации" vertex="1">
+          <mxGeometry height="70" width="180" x="660" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="Notify" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" value="Сервис уведомлений" vertex="1">
+          <mxGeometry height="70" width="180" x="870" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="Support" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" value="Сервис техподдержки" vertex="1">
+          <mxGeometry height="70" width="220" x="450" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="DB" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;fontStyle=1;" value="PostgreSQL&lt;br&gt;Единая база данных" vertex="1">
+          <mxGeometry height="90" width="220" x="450" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" edge="1" parent="1" source="Desktop" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=ERone;startArrow=ERmany;endFill=0;startFill=0;fontSize=12;" target="API" value="HTTPS / JSON">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="Bot" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=ERone;startArrow=ERmany;endFill=0;startFill=0;fontSize=12;" target="API" value="HTTPS / JSON">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="API" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=ERone;startArrow=ERmany;endFill=0;startFill=0;fontSize=12;" target="Auth" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="API" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=ERone;startArrow=ERmany;endFill=0;startFill=0;fontSize=12;" target="Queue" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="API" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=ERone;startArrow=ERmany;endFill=0;startFill=0;fontSize=12;" target="Schedule" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="API" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=ERone;startArrow=ERmany;endFill=0;startFill=0;fontSize=12;" target="Reputation" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="API" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=ERone;startArrow=ERmany;endFill=0;startFill=0;fontSize=12;" target="Notify" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="API" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=ERone;startArrow=ERmany;endFill=0;startFill=0;fontSize=12;" target="Support" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="Auth" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=ERone;startArrow=ERmany;endFill=0;startFill=0;fontSize=12;" target="DB" value="Entity Framework Core">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="Queue" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=ERone;startArrow=ERmany;endFill=0;startFill=0;fontSize=12;" target="DB" value="Entity Framework Core">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="Schedule" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=ERone;startArrow=ERmany;endFill=0;startFill=0;fontSize=12;" target="DB" value="Entity Framework Core">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="Reputation" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=ERone;startArrow=ERmany;endFill=0;startFill=0;fontSize=12;" target="DB" value="Entity Framework Core">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="Notify" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=ERone;startArrow=ERmany;endFill=0;startFill=0;fontSize=12;" target="DB" value="Entity Framework Core">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="Support" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=ERone;startArrow=ERmany;endFill=0;startFill=0;fontSize=12;" target="DB" value="Entity Framework Core">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
