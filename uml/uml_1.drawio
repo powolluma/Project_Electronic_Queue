@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="ChatGPT" pages="4">
   <diagram id="class-er" name="Class ER">
-    <mxGraphModel dx="819" dy="998" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="850" math="0" shadow="0">
+    <mxGraphModel dx="1684" dy="1022" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="850" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -10,10 +10,10 @@
         <mxCell id="di4VGGyoYF98DbFI17De-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Telegram-бот&lt;br&gt;&lt;br&gt;Python / Aiogram" vertex="1">
           <mxGeometry height="160" width="290" x="620" y="160" as="geometry" />
         </mxCell>
-        <mxCell id="di4VGGyoYF98DbFI17De-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Единый сервер&lt;br&gt;&lt;br&gt;C# / ASP.NET Core Web API" vertex="1">
+        <mxCell id="di4VGGyoYF98DbFI17De-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Серверная часть / C# / ASP.NET Core" vertex="1">
           <mxGeometry height="160" width="290" x="350" y="440" as="geometry" />
         </mxCell>
-        <mxCell id="di4VGGyoYF98DbFI17De-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Единая база данных&lt;br&gt;&lt;br&gt;PostgreSQL" vertex="1">
+        <mxCell id="di4VGGyoYF98DbFI17De-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="MS SQL Server" vertex="1">
           <mxGeometry height="120" width="225" x="385" y="700" as="geometry" />
         </mxCell>
         <mxCell id="di4VGGyoYF98DbFI17De-7" edge="1" parent="1" source="di4VGGyoYF98DbFI17De-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontColor=default;fontSize=14;labelBackgroundColor=none;endArrow=block;endFill=1;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="di4VGGyoYF98DbFI17De-3" value="">
@@ -23,19 +23,19 @@
             <mxPoint x="510" y="420" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="di4VGGyoYF98DbFI17De-8" edge="1" parent="1" source="di4VGGyoYF98DbFI17De-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontColor=light-dark(#000000,#EDEDED);fontSize=14;labelBackgroundColor=none;endArrow=block;endFill=1;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontStyle=0;startArrow=none;startFill=0;" target="di4VGGyoYF98DbFI17De-3" value="&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212));&quot;&gt;REST API / HTTPS / JSON&lt;/span&gt;">
+        <mxCell id="di4VGGyoYF98DbFI17De-8" edge="1" parent="1" source="di4VGGyoYF98DbFI17De-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontColor=light-dark(#000000,#EDEDED);fontSize=14;labelBackgroundColor=none;endArrow=block;endFill=1;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontStyle=0;startArrow=none;startFill=0;" target="di4VGGyoYF98DbFI17De-3" value="TCP">
           <mxGeometry relative="1" x="0.6923" y="-155" as="geometry">
             <mxPoint as="offset" />
             <mxPoint x="420" y="365" as="sourcePoint" />
             <mxPoint x="700" y="485" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="di4VGGyoYF98DbFI17De-12" connectable="0" parent="di4VGGyoYF98DbFI17De-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=14;fontColor=light-dark(#000000,#EDEDED);fontStyle=0;labelBackgroundColor=none;" value="&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212));&quot;&gt;REST API / HTTPS / JSON&lt;/span&gt;" vertex="1">
+        <mxCell id="di4VGGyoYF98DbFI17De-12" connectable="0" parent="di4VGGyoYF98DbFI17De-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=14;fontColor=light-dark(#000000,#EDEDED);fontStyle=0;labelBackgroundColor=none;" value="TCP / UDP" vertex="1">
           <mxGeometry relative="1" x="-0.0974" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="di4VGGyoYF98DbFI17De-9" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontColor=default;fontSize=14;labelBackgroundColor=none;endArrow=block;endFill=1;strokeWidth=2;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="di4VGGyoYF98DbFI17De-4" value="&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212));&quot;&gt;Entity Framework Core&lt;/span&gt;">
+        <mxCell id="di4VGGyoYF98DbFI17De-9" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontColor=default;fontSize=14;labelBackgroundColor=none;endArrow=block;endFill=1;strokeWidth=2;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="di4VGGyoYF98DbFI17De-4" value="SQL-запросы (TCP)">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="497.5" y="600" as="sourcePoint" />
             <mxPoint x="497.5" y="755" as="targetPoint" />
