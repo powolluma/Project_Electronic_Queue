@@ -1,0 +1,24 @@
+<UserControl x:Class="QPass.Client.TableView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Border Background="White" CornerRadius="16" BorderBrush="{StaticResource LineBrush}" BorderThickness="1" Padding="20">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <!-- Поиск и кнопки действий (создаются в коде) -->
+            <WrapPanel x:Name="Toolbar" Grid.Row="0" Margin="0,0,0,12"/>
+
+            <DataGrid x:Name="Table" Grid.Row="1" AutoGenerateColumns="False" IsReadOnly="True"
+                      SelectionMode="Single" SelectionUnit="FullRow" HeadersVisibility="Column"
+                      GridLinesVisibility="Horizontal" HorizontalGridLinesBrush="{StaticResource LineBrush}"
+                      CanUserAddRows="False" RowHeaderWidth="0" Background="White" BorderThickness="0"
+                      FontSize="13" RowBackground="White" AlternatingRowBackground="#F8FAFE"/>
+
+            <TextBlock x:Name="EmptyText" Grid.Row="1" Text="Данных нет." Foreground="{StaticResource MutedBrush}"
+                       HorizontalAlignment="Center" VerticalAlignment="Center" Visibility="Collapsed"/>
+        </Grid>
+    </Border>
+</UserControl>
