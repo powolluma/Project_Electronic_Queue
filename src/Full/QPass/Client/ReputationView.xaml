@@ -1,0 +1,17 @@
+<UserControl x:Class="QPass.Client.ReputationView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Border Background="White" CornerRadius="16" BorderBrush="{StaticResource LineBrush}" BorderThickness="1" Padding="28">
+        <StackPanel MaxWidth="520" HorizontalAlignment="Left">
+            <StackPanel Orientation="Horizontal">
+                <TextBlock x:Name="ValueText" FontSize="56" FontWeight="Bold" Foreground="{StaticResource BrandBrush}"/>
+                <TextBlock Text=" из 100" FontSize="18" Foreground="{StaticResource MutedBrush}" VerticalAlignment="Bottom" Margin="0,0,0,12"/>
+            </StackPanel>
+            <TextBlock x:Name="LevelText" FontSize="16" FontWeight="SemiBold" Margin="0,4,0,0"/>
+            <TextBlock x:Name="HorizonText" Foreground="{StaticResource MutedBrush}" Margin="0,6,0,0" TextWrapping="Wrap"/>
+            <TextBlock x:Name="RestrictionText" Margin="0,6,0,0" TextWrapping="Wrap"/>
+
+            <TextBlock Text="Последние изменения" FontWeight="SemiBold" Margin="0,24,0,6"/>
+            <ListBox x:Name="HistoryList" Height="200" FontSize="14"/>
+        </StackPanel>
+    </Border>
+</UserControl>

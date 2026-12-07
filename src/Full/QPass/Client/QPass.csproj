@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>QPass.Client</RootNamespace>
+    
+    <!-- позволяет запускаться и на более новом установленном .NET (9/10) -->
+    <RollForward>Major</RollForward>
+
+    <!-- иконка приложения (файл .exe и панель задач) -->
+    <ApplicationIcon>Assets\logo.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- картинки и иконка вшиваются в программу -->
+    <Resource Include="Assets\**\*.*" Exclude="Assets\**\*.mp3" />
+
+    <!-- звуки (успех и отмена) копируются рядом с программой: MediaPlayer читает их как обычные файлы -->
+    <None Update="Assets\**\*.mp3" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>
